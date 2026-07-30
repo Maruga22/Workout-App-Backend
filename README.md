@@ -1,4 +1,4 @@
-# Workout Tracker API
+# Workout Application Tracker API
 
 A Flask + SQLAlchemy + Marshmallow backend for a workout tracking application
 used by personal trainers. Trainers can create workouts, maintain a reusable
